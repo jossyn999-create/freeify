@@ -1,0 +1,756 @@
+{
+  "users": [
+    {
+      "id": "user-owner",
+      "email": "jossyn999@gmail.com",
+      "username": "jossyn",
+      "role": "admin",
+      "status": "active",
+      "bio": "Freeify owner.",
+      "joinedAt": "2026-07-05T20:13:15.840Z",
+      "passwordHash": "scrypt$939c28af864e4bad6714c323047e5505$548c1eae97605603fa8ba0a989d222e4856c49c93b790547592d97b8bb46b3c7a1f1611452758ff400bc527e2e6b6a9651c9ca57a1b9f578241975b5b39f8000"
+    }
+  ],
+  "songs": [
+    {
+      "id": "song-185fc531-8364-451f-9bd2-3aab9f91094b",
+      "title": "Insert Cash",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 101,
+      "audioUrl": "/uploads/audio/1783283290108-user-owner-insert-cash.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:28:10.275Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": "2026-07-05T20:28:12.591Z"
+    },
+    {
+      "id": "song-1a8a06bb-c95e-47ba-9e99-62d0f8771878",
+      "title": "Insert Cash",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 101,
+      "audioUrl": "/uploads/audio/1783283287419-user-owner-insert-cash.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:28:07.566Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-bd17b1c4-2b1b-4eb0-8fc7-52ddf3a88bc7",
+      "title": "GUTS!",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 132,
+      "audioUrl": "/uploads/audio/1783283282000-user-owner-guts-.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:28:02.190Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-b0cea739-9f78-49b0-9674-9497e5b94d81",
+      "title": "Halloween Theme   Main Title",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 176,
+      "audioUrl": "/uploads/audio/1783283276619-user-owner-halloween-theme-main-title.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:27:56.771Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-baf51672-c3b2-4361-9724-e7382daeb1f8",
+      "title": "Gimme a Second",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 115,
+      "audioUrl": "/uploads/audio/1783283190901-user-owner-gimme-a-second.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:26:31.038Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-8d5445c4-2595-4b7e-bf6d-348d5cb78d75",
+      "title": "thomas",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 125,
+      "audioUrl": "/uploads/audio/1783282978307-user-owner-thomas.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:22:58.470Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-695d4e52-2825-41d2-98fc-fb263fe1e170",
+      "title": "Голова",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 176,
+      "audioUrl": "/uploads/audio/1783282975127-user-owner--.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:22:55.327Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-9c9afe1e-7a2d-4369-bee6-e3dbaa860f76",
+      "title": "Wendy",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 160,
+      "audioUrl": "/uploads/audio/1783282970176-user-owner-wendy.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:22:50.493Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-cb29bf6e-9c65-49ff-90b9-1dde0b0bd73a",
+      "title": "Welcome To Brixton",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 181,
+      "audioUrl": "/uploads/audio/1783282742161-user-owner-welcome-to-brixton.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:19:02.293Z",
+      "likeCount": 1,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-b4e2547e-b621-41dc-bed7-b36eb062687f",
+      "title": "Vaas",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 100,
+      "audioUrl": "/uploads/audio/1783282738937-user-owner-vaas.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:18:59.062Z",
+      "likeCount": 1,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-a7d509cd-d923-491d-bdaf-e3653007d12a",
+      "title": "TITLE WAVE",
+      "artist": "jossyn",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 116,
+      "audioUrl": "/uploads/audio/1783282734609-user-owner-title-wave.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-owner",
+      "creatorPulseId": "user-owner",
+      "creatorUsername": "jossyn",
+      "uploadedAt": "2026-07-05T20:18:54.740Z",
+      "likeCount": 1,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": null
+    },
+    {
+      "id": "song-2666f692-b821-485c-9467-0e515aebfa25",
+      "title": "She",
+      "artist": "mira_listener",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 253,
+      "audioUrl": "/uploads/audio/1783282039743-user-listener-she.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-listener",
+      "creatorPulseId": "user-listener",
+      "creatorUsername": "mira_listener",
+      "uploadedAt": "2026-07-05T20:07:19.828Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": "2026-07-05T20:18:46.698Z"
+    },
+    {
+      "id": "song-641a0448-c973-4f95-ba1c-602e9cbf9be3",
+      "title": "22 Grand",
+      "artist": "mira_listener",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 143,
+      "audioUrl": "/uploads/audio/1783282033784-user-listener-22-grand.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-listener",
+      "creatorPulseId": "user-listener",
+      "creatorUsername": "mira_listener",
+      "uploadedAt": "2026-07-05T20:07:13.821Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": "2026-07-05T20:18:47.579Z"
+    },
+    {
+      "id": "song-486771f0-90f5-48d7-982b-e271e13c206e",
+      "title": "3 Haselnüsse   Sped Up",
+      "artist": "mira_listener",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 136,
+      "audioUrl": "/uploads/audio/1783282033638-user-listener-3-haseln-sse-sped-up.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-listener",
+      "creatorPulseId": "user-listener",
+      "creatorUsername": "mira_listener",
+      "uploadedAt": "2026-07-05T20:07:13.684Z",
+      "likeCount": 0,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": "2026-07-05T20:18:45.805Z"
+    },
+    {
+      "id": "song-cecfdc0e-5eed-48ce-8678-267e49d798b3",
+      "title": "Devils Never Cry (Power Glove Lullaby Mix)",
+      "artist": "mira_listener",
+      "album": "Community Uploads",
+      "genre": "Electronic",
+      "mood": "Fresh",
+      "duration": 84,
+      "audioUrl": "/uploads/audio/1783280876307-user-listener-devils-never-cry-power-glove-lullaby-mix-.mp3",
+      "coverUrl": "/covers/community-upload.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-listener",
+      "creatorPulseId": "user-listener",
+      "creatorUsername": "mira_listener",
+      "uploadedAt": "2026-07-05T19:47:56.343Z",
+      "likeCount": 1,
+      "playCount": 0,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": false,
+      "metadata": {
+        "uploadedVia": "local drag and drop"
+      },
+      "deletedAt": "2026-07-05T20:18:49.068Z"
+    },
+    {
+      "id": "song-neon-runner",
+      "title": "Neon Runner",
+      "artist": "Aurora Lane",
+      "album": "Freeify Sessions",
+      "genre": "Synthwave",
+      "mood": "Driving",
+      "duration": 18,
+      "audioUrl": "/uploads/audio/demo-neon-runner.wav",
+      "coverUrl": "/covers/neon-runner.svg",
+      "waveformColor": "#1ed760",
+      "creatorUserId": "user-admin",
+      "creatorPulseId": "ADM-0001",
+      "creatorUsername": "aurora_admin",
+      "uploadedAt": "2026-07-05T19:42:23.620Z",
+      "likeCount": 1,
+      "playCount": 128,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": true,
+      "metadata": {
+        "source": "Seed demo track"
+      },
+      "deletedAt": "2026-07-05T20:14:55.442Z"
+    },
+    {
+      "id": "song-soft-orbit",
+      "title": "Soft Orbit",
+      "artist": "Mira Sol",
+      "album": "Room Sketches",
+      "genre": "Lo-fi",
+      "mood": "Warm",
+      "duration": 18,
+      "audioUrl": "/uploads/audio/demo-soft-orbit.wav",
+      "coverUrl": "/covers/soft-orbit.svg",
+      "waveformColor": "#78dcca",
+      "creatorUserId": "user-listener",
+      "creatorPulseId": "USR-0002",
+      "creatorUsername": "mira_listener",
+      "uploadedAt": "2026-07-05T19:42:23.620Z",
+      "likeCount": 2,
+      "playCount": 86,
+      "commentCount": 0,
+      "visibility": "public",
+      "explicit": false,
+      "downloadEnabled": true,
+      "metadata": {
+        "source": "Seed demo track"
+      },
+      "deletedAt": "2026-07-05T19:47:42.744Z"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "playlist-a0fa08fe-2c37-4c11-aa38-46df0469962f",
+      "name": "Test Mix",
+      "description": "Created in Freeify",
+      "coverUrl": "/covers/night-drive.svg",
+      "icon": "list-music",
+      "ownerUserId": "user-owner",
+      "ownerPulseId": "user-owner",
+      "ownerUsername": "jossyn",
+      "visibility": "public",
+      "collaborative": false,
+      "songIds": [],
+      "likeCount": 0,
+      "playCount": 0,
+      "createdAt": "2026-07-05T20:24:47.141Z",
+      "updatedAt": "2026-07-05T20:24:55.757Z",
+      "deletedAt": "2026-07-05T20:24:55.757Z"
+    },
+    {
+      "id": "playlist-ce2fe2fe-67d3-4a8e-813b-e38812bc5cd2",
+      "name": "chill",
+      "description": "Created in Freeify",
+      "coverUrl": "/covers/night-drive.svg",
+      "icon": "list-music",
+      "ownerUserId": "user-owner",
+      "ownerPulseId": "user-owner",
+      "ownerUsername": "jossyn",
+      "visibility": "public",
+      "collaborative": false,
+      "songIds": [
+        "song-cb29bf6e-9c65-49ff-90b9-1dde0b0bd73a",
+        "song-8d5445c4-2595-4b7e-bf6d-348d5cb78d75"
+      ],
+      "likeCount": 0,
+      "playCount": 0,
+      "createdAt": "2026-07-05T20:23:46.295Z",
+      "updatedAt": "2026-07-05T20:25:45.328Z",
+      "deletedAt": null
+    },
+    {
+      "id": "playlist-932c1645-4411-4dcb-b992-505857e065f4",
+      "name": "Weekend Mix",
+      "description": "Created in Freeify",
+      "coverUrl": "/covers/night-drive.svg",
+      "icon": "list-music",
+      "ownerUserId": "user-owner",
+      "ownerPulseId": "user-owner",
+      "ownerUsername": "jossyn",
+      "visibility": "public",
+      "collaborative": false,
+      "songIds": [],
+      "likeCount": 0,
+      "playCount": 0,
+      "createdAt": "2026-07-05T20:23:38.560Z",
+      "updatedAt": "2026-07-05T20:23:49.698Z",
+      "deletedAt": "2026-07-05T20:23:49.698Z"
+    },
+    {
+      "id": "playlist-4c6fbc7f-bcb8-459e-b0d5-2e637abcfe0c",
+      "name": "P",
+      "description": "Created in Freeify",
+      "coverUrl": "/covers/night-drive.svg",
+      "icon": "list-music",
+      "ownerUserId": "user-owner",
+      "ownerPulseId": "user-owner",
+      "ownerUsername": "jossyn",
+      "visibility": "public",
+      "collaborative": false,
+      "songIds": [],
+      "likeCount": 0,
+      "playCount": 0,
+      "createdAt": "2026-07-05T20:09:41.155Z",
+      "updatedAt": "2026-07-05T20:09:49.648Z",
+      "deletedAt": "2026-07-05T20:09:49.648Z"
+    },
+    {
+      "id": "playlist-043825ad-6baa-47d7-9789-03ff8a57c9cd",
+      "name": "Good 1",
+      "description": "Created in Freeify",
+      "coverUrl": "/covers/night-drive.svg",
+      "icon": "list-music",
+      "ownerUserId": "user-owner",
+      "ownerPulseId": "user-owner",
+      "ownerUsername": "jossyn",
+      "visibility": "public",
+      "collaborative": false,
+      "songIds": [],
+      "likeCount": 0,
+      "playCount": 0,
+      "createdAt": "2026-07-05T19:48:20.311Z",
+      "updatedAt": "2026-07-05T20:06:36.558Z",
+      "deletedAt": "2026-07-05T20:06:36.558Z"
+    },
+    {
+      "id": "playlist-night-drive",
+      "name": "Night Drive",
+      "description": "Dark roads, clean synths, and late-session focus.",
+      "coverUrl": "/covers/night-drive.svg",
+      "icon": "headphones",
+      "ownerUserId": "user-owner",
+      "ownerPulseId": "user-owner",
+      "ownerUsername": "jossyn",
+      "visibility": "public",
+      "collaborative": false,
+      "songIds": [
+        "song-soft-orbit"
+      ],
+      "likeCount": 12,
+      "playCount": 310,
+      "createdAt": "2026-07-05T19:42:23.620Z",
+      "updatedAt": "2026-07-05T20:09:27.752Z",
+      "deletedAt": "2026-07-05T20:09:27.752Z"
+    }
+  ],
+  "likes": {
+    "user-owner": [
+      "song-a7d509cd-d923-491d-bdaf-e3653007d12a",
+      "song-b4e2547e-b621-41dc-bed7-b36eb062687f",
+      "song-cb29bf6e-9c65-49ff-90b9-1dde0b0bd73a"
+    ]
+  },
+  "settings": {
+    "siteName": "Freeify",
+    "uploadLimitMb": 100,
+    "allowPublicUploads": true,
+    "announcement": "sup"
+  },
+  "moderationLogs": [
+    {
+      "id": "log-0904ac30-e06a-4bc5-b198-d38026cd7a2a",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "removed_song",
+      "targetType": "song",
+      "targetId": "song-185fc531-8364-451f-9bd2-3aab9f91094b",
+      "metadata": {
+        "title": "Insert Cash"
+      },
+      "createdAt": "2026-07-05T20:28:12.591Z"
+    },
+    {
+      "id": "log-66f40727-0d85-405f-8215-f4a6ce779078",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "removed_playlist",
+      "targetType": "playlist",
+      "targetId": "playlist-a0fa08fe-2c37-4c11-aa38-46df0469962f",
+      "metadata": {
+        "name": "Test Mix"
+      },
+      "createdAt": "2026-07-05T20:24:55.757Z"
+    },
+    {
+      "id": "log-4af6f9be-6957-4425-a9a9-2e8666fa0295",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "removed_playlist",
+      "targetType": "playlist",
+      "targetId": "playlist-932c1645-4411-4dcb-b992-505857e065f4",
+      "metadata": {
+        "name": "Weekend Mix"
+      },
+      "createdAt": "2026-07-05T20:23:49.698Z"
+    },
+    {
+      "id": "log-742af1a9-5967-42b1-ba24-7b49e22f798d",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "removed_song",
+      "targetType": "song",
+      "targetId": "song-cecfdc0e-5eed-48ce-8678-267e49d798b3",
+      "metadata": {
+        "title": "Devils Never Cry (Power Glove Lullaby Mix)"
+      },
+      "createdAt": "2026-07-05T20:18:49.068Z"
+    },
+    {
+      "id": "log-8bf0e8b2-6ca5-4745-b0ec-2e7d1068ff41",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "removed_song",
+      "targetType": "song",
+      "targetId": "song-641a0448-c973-4f95-ba1c-602e9cbf9be3",
+      "metadata": {
+        "title": "22 Grand"
+      },
+      "createdAt": "2026-07-05T20:18:47.580Z"
+    },
+    {
+      "id": "log-a7a74bf5-5b84-4faf-a3de-eea7536c3901",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "removed_song",
+      "targetType": "song",
+      "targetId": "song-2666f692-b821-485c-9467-0e515aebfa25",
+      "metadata": {
+        "title": "She"
+      },
+      "createdAt": "2026-07-05T20:18:46.698Z"
+    },
+    {
+      "id": "log-9a54d399-548a-40e0-bebe-8a63efa719b1",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "removed_song",
+      "targetType": "song",
+      "targetId": "song-486771f0-90f5-48d7-982b-e271e13c206e",
+      "metadata": {
+        "title": "3 Haselnüsse   Sped Up"
+      },
+      "createdAt": "2026-07-05T20:18:45.805Z"
+    },
+    {
+      "id": "log-81b456d3-10fb-4a30-85d9-d71a8608efe2",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "set_role",
+      "targetType": "profile",
+      "targetId": "user-owner",
+      "metadata": {
+        "role": "user"
+      },
+      "createdAt": "2026-07-05T20:15:00.832Z"
+    },
+    {
+      "id": "log-7a039991-a9f7-4639-8fdc-e59b285e65c1",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "set_role",
+      "targetType": "profile",
+      "targetId": "user-owner",
+      "metadata": {
+        "role": "moderator"
+      },
+      "createdAt": "2026-07-05T20:15:00.689Z"
+    },
+    {
+      "id": "log-e2a945f8-6917-4c2b-9ede-053a8d027b81",
+      "actorUserId": "user-owner",
+      "actorRole": "admin",
+      "action": "removed_song",
+      "targetType": "song",
+      "targetId": "song-neon-runner",
+      "metadata": {
+        "title": "Neon Runner"
+      },
+      "createdAt": "2026-07-05T20:14:55.442Z"
+    },
+    {
+      "id": "log-c3c2a26e-3a65-42d3-983d-b8e3c769723a",
+      "actorUserId": "user-admin",
+      "actorRole": "admin",
+      "action": "removed_playlist",
+      "targetType": "playlist",
+      "targetId": "playlist-4c6fbc7f-bcb8-459e-b0d5-2e637abcfe0c",
+      "metadata": {
+        "name": "P"
+      },
+      "createdAt": "2026-07-05T20:09:49.648Z"
+    },
+    {
+      "id": "log-6032c4b3-b36f-4b3e-8344-4af774af6935",
+      "actorUserId": "user-admin",
+      "actorRole": "admin",
+      "action": "removed_playlist",
+      "targetType": "playlist",
+      "targetId": "playlist-night-drive",
+      "metadata": {
+        "name": "Night Drive"
+      },
+      "createdAt": "2026-07-05T20:09:27.752Z"
+    },
+    {
+      "id": "log-bf950ce9-395f-49f6-9d1e-139acd4fea38",
+      "actorUserId": "user-listener",
+      "actorRole": "user",
+      "action": "deleted_own_playlist",
+      "targetType": "playlist",
+      "targetId": "playlist-043825ad-6baa-47d7-9789-03ff8a57c9cd",
+      "metadata": {
+        "name": "Good 1"
+      },
+      "createdAt": "2026-07-05T20:06:36.559Z"
+    },
+    {
+      "id": "log-4101a556-cf22-4090-bbe3-dd846a1b166b",
+      "actorUserId": "user-listener",
+      "actorRole": "user",
+      "action": "deleted_own_song",
+      "targetType": "song",
+      "targetId": "song-soft-orbit",
+      "metadata": {
+        "title": "Soft Orbit"
+      },
+      "createdAt": "2026-07-05T19:47:42.745Z"
+    }
+  ]
+}
